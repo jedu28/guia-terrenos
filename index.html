@@ -248,5 +248,127 @@ function spy() {
 window.addEventListener('scroll', spy, { passive: true });
 calc(); progress(); spy();
 </script>
+<button type="button" id="lang" lang="es" style="position:fixed;right:12px;bottom:12px;z-index:10;font:700 14px Inter,system-ui,sans-serif;padding:12px 18px;border-radius:999px;border:2px solid #ffffff;background:#0b5159;color:#ffffff;box-shadow:0 4px 14px rgba(0,0,0,.3);cursor:pointer">Español</button>
+<script>
+(() => {
+const ES = {
+"3. Avaliar":"3. Evaluar","1. Entender":"1. Entender","2. Calcular":"2. Calcular","4. Confirmar":"4. Confirmar","5. Comprar":"5. Comprar",
+"LA GLÓRIA IMOBILIÁRIA":"LA GLÓRIA INMOBILIARIA",
+"Terrenos em Encarnación, Paraguai, em 130 parcelas fixas em guarani":"Terrenos en Encarnación, Paraguay, en 130 cuotas fijas en guaraníes",
+"Lotes de 12 × 30 m (360 m²), financiados direto com a imobiliária, sem consulta a SPC ou Serasa. Brasileiros podem comprar antes de ter a cédula paraguaia.":"Lotes de 12 × 30 m (360 m²), financiados directamente con la inmobiliaria, sin consulta a SPC ni Serasa (burós de crédito de Brasil). Los brasileños pueden comprar antes de tener la cédula paraguaya.",
+"Começar pela etapa 1":"Empezar por la etapa 1","Ler os riscos antes":"Leer antes los riesgos",
+"Etapa 1 de 5 · Entender":"Etapa 1 de 5 · Entender","O essencial em um minuto":"Lo esencial en un minuto",
+"Parcelas fixas em guarani. A entrada é a 1ª parcela. Em reais, o valor varia com o câmbio.":"Cuotas fijas en guaraníes. La entrega inicial es la 1ª cuota. En reales, el valor varía según el cambio.",
+"Posse":"Posesión","Já na assinatura do contrato: pode construir, morar, alugar ou vender o ágio.":"Desde la firma del contrato: puedes construir, vivir, alquilar o transferir tus derechos.",
+"Escritura":"Escritura","Só depois de quitar, desmembrar o lote e ter a cédula permanente.":"Solo después de terminar de pagar, fraccionar el lote y tener la cédula permanente.",
+"11 anos":"11 años","De atuação da La Glória em loteamentos, segundo a própria empresa.":"De trayectoria de La Glória en loteamientos, según la propia empresa.",
+"Não é condomínio fechado nem loteamento de alto padrão: é um loteamento em desenvolvimento.":"No es un barrio cerrado ni un loteamiento de lujo: es un loteamiento en desarrollo.",
+"Próximo: calcular quanto vou pagar →":"Siguiente: calcular cuánto voy a pagar →",
+"Etapa 2 de 5 · Calcular":"Etapa 2 de 5 · Calcular","Quanto vou pagar?":"¿Cuánto voy a pagar?",
+"Entrada: é o pagamento da 1ª parcela. Confirme com o corretor se há alguma outra taxa. À vista, o desconto é de 40%.":"Entrega inicial: es el pago de la 1ª cuota. Confirma con el agente si hay algún otro cargo. Al contado, el descuento es del 40%.",
+"Digite o valor da parcela informado pelo corretor e a cotação do dia.":"Ingresa el valor de la cuota que te informó el agente y la cotización del día.",
+"Valor da parcela (Gs.)":"Valor de la cuota (Gs.)","Câmbio de hoje: R$ 1 = quantos guaranis? (opcional)":"Cambio de hoy: R$ 1 = ¿cuántos guaraníes? (opcional)",
+"E se eu desistir depois de":"¿Y si desisto después de","parcelas pagas?":"cuotas pagadas?",
+"Total das 130 parcelas":"Total de las 130 cuotas","Digite o valor da parcela para ver o resultado.":"Ingresa el valor de la cuota para ver el resultado.",
+"Parcela hoje, em reais":"Cuota hoy, en reales","Informe parcela e câmbio":"Ingresa cuota y cambio",
+"Valor que você perde se desistir nesse ponto":"Monto que pierdes si desistes en ese punto",
+"Simulação sem impostos, taxas, escritura ou obras. Pagamento à vista tem 40% de desconto. Confirme as condições com o corretor.":"Simulación sin impuestos, cargos, escritura ni obras. El pago al contado tiene 40% de descuento. Confirma las condiciones con el agente.",
+"Próximo: avaliar o que recebo →":"Siguiente: evaluar qué recibo →",
+"Etapa 3 de 5 · Avaliar":"Etapa 3 de 5 · Evaluar","Quando o lote é meu no papel?":"¿Cuándo el lote es mío en los papeles?",
+"Na assinatura":"En la firma","Você recebe a posse. O lote ainda faz parte da matrícula geral do loteamento.":"Recibes la posesión. El lote todavía forma parte de la matrícula general del loteamiento.",
+"Durante o pagamento":"Durante el pago","A imobiliária paga os impostos. Não é possível trocar de lote.":"La inmobiliaria paga los impuestos. No es posible cambiar de lote.",
+"Após quitar":"Al terminar de pagar","Com o desmembramento, surge a matrícula individual.":"Con el fraccionamiento, se crea la matrícula individual.",
+"Exige cédula paraguaia permanente, por lei. O custo da emissão é seu.":"La ley exige cédula paraguaya permanente. El costo de emisión corre por tu cuenta.",
+"Ver estrutura e custos →":"Ver infraestructura y costos →","Estrutura e custos além da parcela":"Infraestructura y costos además de la cuota",
+"Não é condomínio fechado nem loteamento de alto padrão com infraestrutura completa.":"No es un barrio cerrado ni un loteamiento de lujo con infraestructura completa.",
+"Energia":"Electricidad","Há rede. Você paga à ANDE a instalação do medidor, pedida pela imobiliária.":"Hay red. Pagas a la ANDE la instalación del medidor, que solicita la inmobiliaria.",
+"Água":"Agua","Poço coletivo oferecido pela imobiliária.":"Pozo comunitario ofrecido por la inmobiliaria.",
+"Esgoto":"Desagüe cloacal","Não há rede: cada comprador faz sua fossa.":"No hay red: cada comprador hace su pozo ciego.",
+"Ruas":"Calles","Empedradas (cascalho e pedras). Melhorias futuras são possíveis, não prometidas.":"Empedradas (ripio y piedras). Las mejoras futuras son posibles, no prometidas.",
+"Imposto anual":"Impuesto anual","Após a escritura, em média R$ 150 a R$ 300 (pode variar).":"Después de la escritura, en promedio R$ 150 a R$ 300 (puede variar).",
+"Limpeza do terreno":"Limpieza del terreno","Por conta do comprador.":"A cargo del comprador.",
+"Ver os riscos →":"Ver los riesgos →","Os riscos, antes de decidir":"Los riesgos, antes de decidir",
+"6 parcelas em atraso cancelam o contrato":"6 cuotas atrasadas cancelan el contrato","O cancelamento é automático.":"La cancelación es automática.",
+"Não há reembolso":"No hay reembolso","Se desistir ou parar de pagar, perde o terreno e tudo o que já pagou.":"Si desistes o dejas de pagar, pierdes el terreno y todo lo que ya pagaste.",
+"O câmbio é por sua conta":"El cambio corre por tu cuenta","A parcela não muda em guarani, mas pode ficar mais cara em reais.":"La cuota no cambia en guaraníes, pero puede salir más cara en reales.",
+"Valorização não é garantida":"La valorización no está garantizada","É um loteamento em desenvolvimento. O preço futuro depende da região e das obras.":"Es un loteamiento en desarrollo. El precio futuro depende de la zona y de las obras.",
+"Sem cédula permanente, sem escritura":"Sin cédula permanente, no hay escritura","A imobiliária não presta assessoria de imigração. Procure um profissional antes de comprar.":"La inmobiliaria no brinda asesoría migratoria. Consulta a un profesional antes de comprar.",
+"Faixa de fronteira (Lei 2.532/05)":"Franja de frontera (Ley 2.532/05)",
+"A lei restringe brasileiros em imóveis rurais a até 50 km da fronteira. A La Glória informa que seus lotes não são rurais. Vale a classificação no cadastro, não o tamanho: peça o documento que a comprove.":"La ley impone restricciones a los brasileños en inmuebles rurales hasta 50 km de la frontera. La Glória informa que sus lotes no son rurales. Lo que vale es la clasificación en el catastro, no el tamaño: pide el documento que la compruebe.",
+"Próximo: confirmar se entendi →":"Siguiente: confirmar que entendí →",
+"Etapa 4 de 5 · Confirmar":"Etapa 4 de 5 · Confirmar","Dúvidas frequentes":"Preguntas frecuentes",
+"Preciso morar no Paraguai para comprar?":"¿Necesito vivir en Paraguay para comprar?",
+"Para financiar, não é exigida a cédula paraguaia. Para a escritura definitiva, a cédula permanente é obrigatória.":"Para financiar no se exige la cédula paraguaya. Para la escritura definitiva, la cédula permanente es obligatoria.",
+"Meu nome negativado no Brasil impede?":"¿Tener deudas registradas en Brasil lo impide?","Não há consulta a SPC ou Serasa. É preciso comprovar renda.":"No se consulta SPC ni Serasa. Hay que demostrar ingresos.",
+"Posso vender antes de quitar?":"¿Puedo vender antes de terminar de pagar?",
+"A imobiliária informa que, com a posse, é possível vender o ágio. Confirme no contrato as condições da transferência.":"La inmobiliaria informa que, con la posesión, es posible transferir tus derechos. Confirma en el contrato las condiciones de la transferencia.",
+"Posso trocar de lote?":"¿Puedo cambiar de lote?",
+"Não, depois que a compra é lançada no sistema. Desistir de um para comprar outro não devolve o que foi pago.":"No, una vez que la compra se registra en el sistema. Desistir de uno para comprar otro no devuelve lo pagado.",
+"A imobiliária ajuda com cédula ou imigração?":"¿La inmobiliaria ayuda con la cédula o con migraciones?",
+"Não. Procure um profissional especializado. A exigência da cédula para a escritura vem da lei paraguaia.":"No. Consulta a un profesional especializado. La exigencia de la cédula para la escritura viene de la ley paraguaya.",
+"O que significa matrícula e desmembramento?":"¿Qué significan matrícula y fraccionamiento?",
+"Matrícula é o registro do imóvel. No início há uma só, do loteamento inteiro; o desmembramento dá a cada lote a sua.":"La matrícula es el registro del inmueble. Al principio hay una sola, de todo el loteamiento; el fraccionamiento da a cada lote la suya.",
+"Posso seguir para a compra?":"¿Puedo pasar a la compra?","Marque o que já está claro.":"Marca lo que ya tienes claro.",
+"A parcela é fixa em guarani e varia em reais.":"La cuota es fija en guaraníes y varía en reales.",
+"Calculei o total das 130 parcelas e consigo pagar.":"Calculé el total de las 130 cuotas y puedo pagarlo.",
+"6 parcelas em atraso cancelam o contrato, sem reembolso.":"6 cuotas atrasadas cancelan el contrato, sin reembolso.",
+"Não dá para trocar de lote.":"No se puede cambiar de lote.","A escritura exige cédula permanente e é paga por mim.":"La escritura exige cédula permanente y la pago yo.",
+"Sei o que o loteamento tem e o que não tem.":"Sé lo que el loteamiento tiene y lo que no.","Vou pedir o comprovante de que o lote não é rural.":"Voy a pedir el comprobante de que el lote no es rural.",
+"Próximo: como comprar →":"Siguiente: cómo comprar →",
+"Etapa 5 de 5 · Comprar":"Etapa 5 de 5 · Comprar","Como comprar, passo a passo":"Cómo comprar, paso a paso",
+"Tire as dúvidas no grupo":"Aclara tus dudas en el grupo","de WhatsApp.":"de WhatsApp.","Envie seus dados":"Envía tus datos","e documentos ao corretor.":"y documentos al agente.",
+"O corretor faz seu cadastro":"El agente te registra","no sistema.":"en el sistema.","Pague a entrada (1ª parcela).":"Paga la entrega inicial (1ª cuota).",
+"Antes disso, o lote continua disponível para outros.":"Hasta entonces, el lote sigue disponible para otros.","Compra confirmada.":"Compra confirmada.",
+"Receba o comprovante":"Recibe el comprobante","de pagamento.":"de pago.","Entre no grupo de proprietários.":"Únete al grupo de propietarios.",
+"Documentos":"Documentos","CPF brasileiro, certidão de antecedentes criminais e comprovante de renda.":"CPF brasileño, certificado de antecedentes penales y comprobante de ingresos.",
+"Contrato de compra e venda":"Contrato de compraventa","Presencial: fica pronto após a 1ª parcela. On-line: após a 2ª. Peça a minuta e leia antes de pagar.":"Presencial: está listo después de la 1ª cuota. En línea: después de la 2ª. Pide el borrador y léelo antes de pagar.",
+"Como pagar":"Cómo pagar",
+"QR code PIX (conta brasileira de pessoa física), transferência (conta no Paraguai) ou presencial (guarani em dinheiro ou débito paraguaio). Não há boleto. O PIX é o mais usado por brasileiros. À vista, o desconto é de 40%.":"Código QR PIX (cuenta brasileña de persona física), transferencia (cuenta en Paraguay) o presencial (guaraníes en efectivo o débito paraguayo). No hay boleto bancario. PIX es el medio más usado por los brasileños. Al contado, el descuento es del 40%.",
+"Falar com um corretor oficial →":"Hablar con un agente oficial →","Ainda com dúvidas? Não compre ainda.":"¿Todavía tienes dudas? No compres aún.",
+"As informações são enviadas pelo grupo de WhatsApp. Corretores oficiais:":"La información se envía por el grupo de WhatsApp. Agentes oficiales:","e":"y",
+"Cuidado com golpes:":"Cuidado con las estafas:",
+"os corretores e a imobiliária não oferecem terrenos no privado. Confira se o contato é um administrador oficial do grupo.":"los agentes y la inmobiliaria no ofrecen terrenos por privado. Verifica que el contacto sea un administrador oficial del grupo.",
+"Para falar com a empresa, use o Instagram oficial.":"Para hablar con la empresa, usa el Instagram oficial.",
+"Encarnación, Itapúa, Paraguai":"Encarnación, Itapúa, Paraguay",
+"Tudo marcado. Siga para a etapa 5.":"Todo marcado. Pasa a la etapa 5.",
+"Guia do comprador: terrenos em Encarnación, Paraguai":"Guía del comprador: terrenos en Encarnación, Paraguay",
+"Etapas da compra":"Etapas de la compra","Ex.: o valor que o corretor passou":"Ej.: el valor que te dio el agente","Cotação de hoje":"Cotización de hoy",
+"Imagem ilustrativa: vista aérea de um loteamento com lotes demarcados, ruas de terra, árvores e poucas casas":"Imagen ilustrativa: vista aérea de un loteamiento con lotes delimitados, calles de tierra, árboles y pocas casas"
+};
+let es = false;
+const orig = new Map();
+const tr = (s) => ES[s]
+  || (/^\d+ de \d+\. Tire/.test(s) ? s.replace('Tire as dúvidas antes de pagar.', 'Aclara tus dudas antes de pagar.') : s.replace('no câmbio informado', 'al cambio ingresado'));
+function text(n) {
+  if (n.parentElement.closest('script,#lang')) return;
+  if (!orig.has(n)) orig.set(n, n.data);
+  const o = orig.get(n), k = o.replace(/\s+/g, ' ').trim();
+  if (k) n.data = es && tr(k) !== k ? o.match(/^\s*/)[0] + tr(k) + o.match(/\s*$/)[0] : o;
+}
+function walk(root) {
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  let n; while ((n = w.nextNode())) text(n);
+}
+const attrs = [...document.querySelectorAll('[aria-label],[alt],[placeholder]')].flatMap((el) =>
+  ['aria-label', 'alt', 'placeholder'].filter((a) => el.hasAttribute(a)).map((a) => [el, a, el.getAttribute(a)]));
+const title = document.title, btn = document.getElementById('lang');
+function set(on) {
+  es = on;
+  walk(document.body);
+  attrs.forEach(([el, a, v]) => el.setAttribute(a, es ? tr(v) : v));
+  document.title = es ? tr(title) : title;
+  document.documentElement.lang = es ? 'es' : 'pt-BR';
+  btn.textContent = es ? 'Português' : 'Español';
+  btn.lang = es ? 'pt-BR' : 'es';
+  try { localStorage.setItem('lang', es ? 'es' : 'pt'); } catch (e) {}
+}
+new MutationObserver((list) => list.forEach((m) => m.addedNodes.forEach((n) => { if (es) n.nodeType === 3 ? text(n) : walk(n); })))
+  .observe(document.body, { childList: true, subtree: true });
+btn.addEventListener('click', () => set(!es));
+let saved; try { saved = localStorage.getItem('lang'); } catch (e) {}
+const q = new URLSearchParams(location.search).get('lang');
+if ((q || saved) === 'es') set(true);
+})();
+</script>
 </body>
 </html>
